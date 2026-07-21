@@ -1,0 +1,6 @@
+{
+  "name": "Kenya Tools",
+  "description": "An all-in-one suite of utility tools including WhatsApp enhancers, text formatters, secure password generators, financial calculators, conversion units, and AI assistant utilities tailored for Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
